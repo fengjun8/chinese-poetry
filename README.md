@@ -1,135 +1,57 @@
-<p align="center">
-  <a href="https://github.com/chinese-poetry/chinese-poetry">
-      <img src="https://avatars3.githubusercontent.com/u/30764933?s=200&v=4" alt="chinese-poetry">
-  </a>
-</p>
-
-<h2 align="center">chinese-poetry: 最全中文诗歌古典文集数据库</h2>
+<h1 align="center">诗匣 · 古诗词大全</h1>
 
 <p align="center">
-  <a href="https://travis-ci.com/chinese-poetry/chinese-poetry" rel="nofollow">
-    <img height="28px" alt="Build Status" src="https://img.shields.io/travis/chinese-poetry/chinese-poetry?style=for-the-badge" style="max-width:100%;">
-  </a>
-  <a href="https://github.com/chinese-poetry/chinese-poetry/blob/master/LICENSE">
-    <img height="28px" alt="License" src="http://img.shields.io/badge/license-mit-blue.svg?style=for-the-badge" style="max-width:100%;">
-  </a>
-  <a href="https://github.com/chinese-poetry/chinese-poetry/graphs/contributors">
-    <img height="28px" alt="Contributors" src="https://img.shields.io/github/contributors/chinese-poetry/chinese-poetry.svg?style=for-the-badge" style="max-width:100%;">
-  </a>
-  <a href="https://www.patreon.com/jackeygao" rel="nofollow">
-    <img height="28px" alt="Patreon" src="https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3Djackeygao%26type%3Dpledges&style=for-the-badge" style="max-width:100%;">
-  </a>
+  <a href="https://fengjinwei.com/"><strong>在线访问：fengjinwei.com</strong></a>
 </p>
 
+从唐诗宋词到历代经典，让每一首诗词都能查得到、学得会、用得上。本站是一个面向学生、教师、诗词爱好者与内容创作者的古诗词查询与学习工具站：收录历代经典诗词，提供名句搜索、飞花令、藏头诗生成与古诗词默写等能力，原文、作者、出处均可逐条查证。
 
-最全的中华古典文集数据库，包含 5.5 万首唐诗、26 万首宋诗、2.1 万首宋词和其他古典文集。诗人包括唐宋两朝近 1.4 万古诗人，和两宋时期 1.5 千古词人。数据来源于互联网。
+## 数据规模
 
-**为什么要做这个仓库?** 古诗是中华民族乃至全世界的瑰宝，我们应该传承下去，虽然有古典文集，但大多数人并没有拥有这些书籍。从某种意义上来说，这些庞大的文集离我们是有一定距离的。而电子版方便拷贝，所以此开源数据库诞生了。此数据库通过 JSON 格式分发，可以让你很方便的开始你的项目。
+- **157.07 万首**古诗词作品，涵盖唐诗、宋诗、宋词、元曲、诗经、楚辞、花间集与蒙学经典。
+- **4.92 万位**历代诗人作者，附朝代、生平简介与收录作品。
+- 名篇与中小学必背篇目人工核对，冷门作品分批上线；同名作者先按来源分别保留，核对无误后再合并展示。数据最近一次校验更新于 2026 年 12 月。
 
-古诗采集没有记录过程，因为古诗数据庞大，目标网站有限制，采集过程经常中断超过了一个星期。2017 年新加入全宋词，[全宋词爬取过程及数据分析](https://jackeygao.github.io/r/words/crawl-ci.html)。
+## 主要功能
 
-## 高频词分析图
+### 查询与浏览
 
-<details open>
-  <summary><b>宋词受欢迎的词牌名</b></summary>
+- **全库搜索**：输入诗词名称、诗句或作者，搜索全库作品与名句；支持按朝代、作者筛选。
+- **诗词数据库**：按朝代浏览古诗词，作品页提供原文、注释、出处、作者与相关推荐。
+- **名家档案**：历代著名诗人索引，附生平简介、朝代与收录作品。
+- **古典文集专题**：诗经、楚辞、花间集、元曲与蒙学经典，按分组目录直达原文。
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/ci_rhythmic_topK.png" alt="两宋喜欢的词牌名">
-</div>
-</details>
+### 名句与创作工具
 
-<details>
-  <summary><b>宋词高频词</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/ci_words_topK.png" alt="宋词高频词" style="max-width:100%;">
-</details>
+- **名句速查**：按友情、励志、哲理、思乡等主题浏览精选名句，查看出处、作者与全诗，或一键制作诗词卡片。
+- **飞花令**：输入一个字，秒查全库含该字的诗句，按位置、朝代筛选。
+- **藏头诗生成器**：输入姓名或祝福语，从真实古诗句库生成带出处的五言或七言集句。
+- **默写打印生成器**：勾选诗词生成可直接打印的默写或填空练习卷。
+- **诗词卡片生成器**：选一句诗，制作适合朋友圈与小红书分享的诗词卡片。
 
-<details>
-  <summary><b>宋词作者作品榜</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/ci_author_topK.png" alt="宋词作者作品榜" style="max-width:100%;">
-</details>
+### 每日内容
 
-<details>
-  <summary><b>唐诗高频词</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/tang_text_topK.png" alt="唐诗高频词" style="max-width:100%;">
-</details>
+- **今日一句**：每日从精选名句库轮换一句，可一键换句、生成卡片。
+- **每日诗词**：每日推荐一首经典作品，附赏析，支持换一首与收藏。
 
-<details>
-  <summary><b>唐诗作者作品榜</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/tang_author_topK.png" alt="唐诗作者作品榜" style="max-width:100%;">
-</details>
+### 语文学习
 
-<details>
-  <summary><b>宋诗高频词</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/song_text_topK.png" alt="宋诗高频词" style="max-width:100%;">
-</details>
+- **小初高必背**：按 2022 版义务教育课标及高中新课标整理，覆盖小学、初中、高中背诵推荐篇目；初中 60 篇（段）、高中 72 篇（首），可直接送入默写制卷工具。
 
-<details>
-  <summary><b>宋诗作者作品榜</b></summary>
-  <img src="https://raw.githubusercontent.com/jackeygao/chinese-poetry/master/images/song_author_topK.png" alt="宋诗作者作品榜" style="max-width:100%;">
-</details>
+### 内容纠错
 
-## 数据集
+- 作品正文右上角提供「报错」入口，也可通过页面右下角「意见反馈」提交问题；报错表单自动记录来源页面，用户只需填写错误说明即可提交。
 
-- [唐诗宋诗](./全唐诗)
-- [全宋词](./宋词)
-- [五代·花间集](./五代诗词/huajianji)
-- [五代·南唐二主词](./五代诗词/nantang)
-- [论语](./论语)
-- [诗经](./诗经)
-- [幽梦影](./幽梦影)
-- [四书五经](./四书五经)
-- [蒙学](./蒙学)
-- [纳兰性德诗集](./纳兰性德)
-- [御定全唐詩](./御定全唐詩)
+## 相关站点
 
+- **谜语大全**（谜语集）：<https://internicdomainnames.com/riddles> —— 5 万+条谜语与灯谜，按年级、难度、节日筛选，支持 AI 猜谜与打印谜语卡片。
 
-## 贡献
+## 数据来源与版权说明
 
-本项目目的是借助技术来生成格式化(JSON)数据，让开发者更方便快速的构建诗词类应用程序。身单力薄，欢迎更多人来维护，你可以通过以下方法来参与贡献：
+本站古诗词原文、作者简介与名句资料，整理自公有领域古籍、开源诗词语料及中小学语文课标推荐篇目。其中基础语料来自开源项目 [chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)，在此致谢原作者与贡献者。本项目在其基础上进行了结构化整理、校勘、索引与产品化开发。
 
-- 直接提交 PR 或者通过 issue 讨论来优化完善此数据库，理论上古诗歌体非宗教类都欢迎加入，部分有争议性的数据需要社区投票讨论决定是否加入。关于诗句的纠错在创建 PR 时请标明出处。更多规范请[参考贡献规范文档](https://github.com/chinese-poetry/chinese-poetry/wiki/%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE%E8%A7%84%E8%8C%83)。
-
-- 如果你没有办法直接参与完善的过程，你也可以通过 「[爱发电赞助](https://afdian.net/a/chinese-poetry)」  「[Patreon 周期性赞助](https://www.patreon.com/jackeygao)」 的形式来持续帮助并激励我去优化完善此数据库。如果您不喜欢周期性赞助，你也可以通过「[支付宝](https://github.com/jackeyGao/JackeyGao.github.io/blob/master/static/images/alipay.png)」或者「[微信赞赏码](https://github.com/jackeyGao/JackeyGao.github.io/blob/master/static/images/wechat.jpg)」进行一次性赞助(备注留下邮箱)。
-
-- 如有建议或吐槽，欢迎联系我的邮箱 gaojunqi@outlook.com。
-
-无论通过哪种形式贡献最终都会使之变得更好！
-
-### 赞助者
-
-无
-
-### 贡献者
-
-<p align="center">
-<img src="https://opencollective.com/chinese-poetry/contributors.svg?width=890&button=false" alt="Contributors">
-</p>
-
-## 案例展示
-
-<details>
-  <summary>案例展示</summary>
-  
-- [中文诗歌主页](https://chinese-poetry.github.io)是一个基于浏览器的诗词网站，包含唐诗三百首、宋词三百首等文集。
-- [animalize](https://github.com/animalize) **/** [QuanTangshi](https://github.com/animalize/QuanTangshi)  *离线全唐诗 Android*
-- [justdark](https://github.com/justdark) **/** [pytorch-poetry-gen](https://github.com/justdark/pytorch-poetry-gen)  *a char-RNN based on pytorch*
-- [Clover27](https://github.com/Clover27) **/** [ancient-Chinese-poem-generator](https://github.com/Clover27/ancient-Chinese-poem-generator)  *Ancient-Chinese-Poem-Generator*
-- [chinese-poetry](https://github.com/chinese-poetry) **/** [poetry-calendar](http://chinese-poetry.github.io/poetry-calendar/)  *诗词周历*
-- [chenyuntc](https://github.com/chenyuntc) **/** [pytorch-book](https://github.com/chenyuntc/pytorch-book/blob/master/chapter9-神经网络写诗(CharRNN)/) *简体唐诗生成(char-RNN)，可生成藏头诗，自定义诗歌意境，前缀等。*
-- [okcy1016](https://github.com/okcy1016) **/** [poetry-desktop](https://github.com/okcy1016/poetry-desktop/) *诗词桌面*
-- [huangjianke](https://github.com/huangjianke) **/** [weapp-poem](https://github.com/huangjianke/weapp-poem/) *诗词墨客 小程序版*
-- [汉字之美](https://hz.xusenlin.com/) *汉字之美是一个方便查询的诗词网站，简洁干净，方便使用。*
-- [PaddlePaddle](https://github.com/PaddlePaddle) **/** [PaddleNLP](https://github.com/PaddlePaddle/PaddleNLP#%E4%BA%A4%E4%BA%92%E5%BC%8Fnotebook%E6%95%99%E7%A8%8B) *基于ERNIE-GEN(Transformer)的深度学习诗词生成，可自行修改逻辑来生成多种诗词风格。*
-- [Harold-y](https://github.com/Harold-y) **/** [chinese-poetry-db-web](https://github.com/Harold-y/chinese-poetry-db-web) *基于本仓库的MySQL DB整合 + 诗词Web端展示与检索*
-- [fengjun8](https://github.com/fengjun8) **/** [古诗词大全](https://fengjinwei.com/) *基于本仓库数据构建的诗词网站，提供唐诗宋词查询、名句速查、飞花令、藏头诗与默写练习等工具。*
-- [谜语大全](https://internicdomainnames.com/riddles) *谜语集：5 万+条谜语与灯谜，按年级、难度、节日筛选，支持 AI 猜谜与打印谜语卡片。*
-  
-</details>
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=chinese-poetry/chinese-poetry&type=Date)](https://star-history.com/#chinese-poetry/chinese-poetry&Date)
+上游 chinese-poetry 项目采用 MIT 许可证，版权归原作者所有。本仓库完整保留上游的 LICENSE 文件与版权声明，未做任何删改。
 
 ## License
 
-[MIT](https://github.com/chinese-poetry/chinese-poetry/blob/master/LICENSE) 许可证。
+本仓库沿用上游项目的 [MIT 许可证](./LICENSE)。上游项目版权归 JackeyGao 及贡献者所有。

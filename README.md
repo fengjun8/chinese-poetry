@@ -121,6 +121,8 @@
 - [汉字之美](https://hz.xusenlin.com/) *汉字之美是一个方便查询的诗词网站，简洁干净，方便使用。*
 - [PaddlePaddle](https://github.com/PaddlePaddle) **/** [PaddleNLP](https://github.com/PaddlePaddle/PaddleNLP#%E4%BA%A4%E4%BA%92%E5%BC%8Fnotebook%E6%95%99%E7%A8%8B) *基于ERNIE-GEN(Transformer)的深度学习诗词生成，可自行修改逻辑来生成多种诗词风格。*
 - [Harold-y](https://github.com/Harold-y) **/** [chinese-poetry-db-web](https://github.com/Harold-y/chinese-poetry-db-web) *基于本仓库的MySQL DB整合 + 诗词Web端展示与检索*
+- [fengjun8](https://github.com/fengjun8) **/** [古诗词大全](https://fengjinwei.com/) *基于本仓库数据构建的诗词网站，提供唐诗宋词查询、名句速查、飞花令、藏头诗与默写练习等工具。*
+- [谜语大全](https://internicdomainnames.com/riddles) *谜语集：5 万+条谜语与灯谜，按年级、难度、节日筛选，支持 AI 猜谜与打印谜语卡片。*
   
 </details>
 
